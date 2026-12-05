@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cinco_de_mayo",
+  "version": "${version}",
+  "name": "Cinco De Mayo",
+  "description": "Empty placeholder mod. Groundwork for launching Python programs from the mod.",
+  "authors": ["zoo"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.zoo.cincodemayo.CincoDeMayo"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
